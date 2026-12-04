@@ -1,0 +1,3 @@
+cd C:\المسار\english_reader
+flutter pub get
+flutter run
